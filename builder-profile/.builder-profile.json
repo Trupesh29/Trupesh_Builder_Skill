@@ -1,0 +1,4 @@
+{
+  "mode": "existing",
+  "ignore": ["evals/*/files/*"]
+}

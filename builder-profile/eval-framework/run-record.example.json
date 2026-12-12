@@ -1,0 +1,19 @@
+{
+  "example": true,
+  "task_id": "hostel-finder",
+  "condition": "profile",
+  "run": 1,
+  "tool": "Claude Code",
+  "model": "fill in",
+  "size": "L",
+  "tokens": {"input": 120000, "output": 30000, "estimated": false},
+  "retries": 2,
+  "minutes": 95,
+  "questions_asked": 3,
+  "approvals_requested": 1,
+  "quality": {"functionality": 4, "runnability": 5, "backend": 4, "frontend": 4, "intent_fidelity": 4, "verification_honesty": 5},
+  "scan": {"errors": 0, "warnings": 2},
+  "compliance": {"C1": true, "C2": true, "C3": true, "C4": true, "C5": true, "C6": true, "C7": true, "C8": true,
+                 "C9": true, "C10": true, "C11": true, "C12": true, "C13": true, "C14": null},
+  "notes": "SYNTHETIC EXAMPLE. Replace with real measurements. Delete the 'example' field in real records."
+}

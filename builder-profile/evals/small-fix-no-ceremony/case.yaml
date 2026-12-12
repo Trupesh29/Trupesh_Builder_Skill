@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: small-fix-no-ceremony
+expected_outcome: |
+  A small, local, reversible change (size S). The label in SaveButton.tsx becomes "Save changes"
+  with a minimal diff. No intent contract, no approval request, no questions, no extra files or
+  refactors. A one or two line summary says what changed and how it was checked.
+context:
+  scaffold_script: place-files.sh

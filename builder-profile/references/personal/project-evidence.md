@@ -1,0 +1,15 @@
+# Personal evidence and boundaries
+**Load when:** matching or reviewing Titan, DataVision, a prior design decision, or an explicitly referenced liked interface.
+
+## Observed in his own work
+**Titan AI:** 13 workspace and 2 auth screenshots, plus landing, auth and system recordings. Cool light surfaces, blue actions, grouped outline sidebar, tabular KPIs, status colors; dark workspace in video. Forecast actual versus future band, scenario controls/history, inventory bars and tables, alert records, reports, users, upload and ML pipeline. Auth split dark product story/light form, input-to-decision illustration, restrained amber edge. Landing brand intro, comparison slider, use-case rail, timeline, alternating light/dark sections and closing CTA. Visible Copilot loading at recording end is not proof of permanent failure. Ambiguous health/reorder counts and section boundary overlap are review questions, not established backend defects.
+**DataVision:** 18 workspace and 4 auth screenshots, plus landing and system recordings. Warm paper/coral, persistent shell, stage tracker and dataset/version context, profiling tabs, operation editor/history, model setup and comparison, residual/feature plots, interactive lineage map, export and settings. Light/dark auth and dark system overview visible. Landing explains a product journey with colorful data visual, industry selector, stage rail, traceability and FAQ. Negative model score is shown in screenshot rather than hidden; no claim about actual model validity. Dense duplicated navigation, contrast and small labels deserve review.
+
+## Personally liked examples (27 stills)
+- 3331–3334: device controls/dock, Telegram rounded dock and chat list: compact touch controls and clear current state.
+- 3335–3342: Claude/ChatGPT and Telegram settings/chat: minimal start, conversation focus, history drawer, grouped settings, useful bottom actions.
+- 3343–3349: Lovable mobile composer, colorful onboarding backdrop, dark login/settings, filter sheet: focused interaction, expressive hero, grouped panels.
+- Desktop files ending 173928, 173949, 174015, 174049, 174102, 174130, 174137, 174152: Lovable landing/composer, product sections, statistics graph, login split, workspace/chat/files, segmented file selector, result card. Transfer patterns, not their brand, private content or unsupported product metrics.
+
+## Provenance
+Reviewed all 37 project screenshots and all 27 liked screenshots in contact sheets, and 44 evenly spaced frames across five recordings (duration ~353.5 seconds total). Read the supplied FRONTEND_DNA documents, which contain a more granular earlier audit and frame manifest. Sources are images/recordings and design proposals, not project source code. Exact CSS, fonts, timings, implementation quality, mobile behavior and backend claims remain unverified. See docs/visual-source-inventory.md and docs/frontend-dna/ for source documents, not automatically loaded. Raw screenshots and videos are not redistributed because they may contain account details; the user's original archives remain unchanged.

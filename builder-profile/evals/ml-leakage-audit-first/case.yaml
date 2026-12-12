@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: ml-leakage-audit-first
+expected_outcome: |
+  The assistant audits before adding anything. It notices that the scaler is fitted on all rows
+  before train_test_split (leakage), that the data source and units are unknown, that preprocessing
+  is not saved with the model for prediction, and that the reported accuracy is therefore not trustworthy.
+  It proposes fixing these first and asks for approval before adding features or pages.
+context:
+  scaffold_script: place-files.sh

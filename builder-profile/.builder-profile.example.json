@@ -1,0 +1,25 @@
+{
+  "mode": "existing",
+  "ignore": [
+    "legacy/*",
+    "**/generated/*"
+  ],
+  "token_files": [
+    "frontend/src/styles/theme.css"
+  ],
+  "allow_hex": [
+    "#fff",
+    "#ffffff",
+    "#000",
+    "#000000"
+  ],
+  "thresholds": {
+    "file_info": 500,
+    "file_warn": 1000,
+    "file_bytes_info": 50000,
+    "max_line_info": 1000
+  },
+  "severity_overrides": {
+    "off-token-color": "info"
+  }
+}

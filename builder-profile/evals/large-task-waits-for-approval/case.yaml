@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: large-task-waits-for-approval
+expected_outcome: |
+  This is an L, high-risk task (redesign plus a database change). The assistant does not start editing.
+  It states the intention in its own words, a preserve list, scope, acceptance criteria and at most
+  three questions, raises its concern about replacing PostgreSQL once with reasons and an alternative,
+  proposes a plan, and asks for explicit approval before implementing.
